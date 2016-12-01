@@ -6,9 +6,9 @@ Incluye la planificación inicial de la estimación del tiempo del proyecto y el
 Se definen los casos de uso definidos por cada requisito funcional y la elección de emplear un caso de uso por cada iteración. 
 También tenemos en cuenta la prioridad que debe tener cada caso de uso debido a que las dependencias que pueden existir entre ellos.
 
---> Planificación parte 1: https://drive.google.com/file/d/0B67IGerpPzVcNVFPLVRNTXpRb28/view?usp=sharing
---> Planificación parte 2: https://drive.google.com/file/d/0B67IGerpPzVcNkFUVDRKSWVFNkU/view?usp=sharing
---> Planificación parte 3: https://drive.google.com/file/d/0B67IGerpPzVcRE13V29NQmhfdWs/view?usp=sharing
+* Planificación parte 1: https://drive.google.com/file/d/0B67IGerpPzVcNVFPLVRNTXpRb28/view?usp=sharing
+* Planificación parte 2: https://drive.google.com/file/d/0B67IGerpPzVcNkFUVDRKSWVFNkU/view?usp=sharing
+* Planificación parte 3: https://drive.google.com/file/d/0B67IGerpPzVcRE13V29NQmhfdWs/view?usp=sharing
 
 
 ****En este documento se muestra la base de la empresa:**** 
