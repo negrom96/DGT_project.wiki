@@ -28,6 +28,7 @@ También tenemos en cuenta la prioridad que debe tener cada caso de uso debido a
 * Iteración 3: https://drive.google.com/file/d/0B67IGerpPzVcU0JjQk1wU25pdUk/view?usp=sharing
 * Iteración 4: https://drive.google.com/file/d/0B_oy_oM7FTYPdWhGM3p1RGlmQ2s/view?usp=sharing
 * Iteración 5: https://drive.google.com/file/d/0B_oy_oM7FTYPRmM5S0oycXR5LU0/view?usp=sharing
+* Iteración 6: https://drive.google.com/file/d/0B_oy_oM7FTYPQnpkZzduVkszNlU/view?usp=sharing
 
 ****En este documento se muestra los modelos de referencia de procesos que seguimos a la hora de realizar todos nuestros proyectos:****
 
