@@ -38,7 +38,8 @@ También tenemos en cuenta la prioridad que debe tener cada caso de uso debido a
 
 ****En este documento se muestra todo lo relacionado con la calidad del proyecto:****
 
---> https://drive.google.com/file/d/0B2ner9iqB688b0hNMnF5cjRFazg/view?usp=sharing
+* Filosofía de calidad: https://drive.google.com/file/d/0B2ner9iqB688b0hNMnF5cjRFazg/view?usp=sharing
+* Preguntas de calidad: https://drive.google.com/file/d/0B67IGerpPzVccFl0d01PWV9CSzQ/view?usp=sharing
 
 
 ****Plan de Gestión de Configuración por el estándar IEEE 828--:****
