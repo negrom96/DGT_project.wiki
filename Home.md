@@ -46,6 +46,10 @@ También tenemos en cuenta la prioridad que debe tener cada caso de uso debido a
 
 --> https://drive.google.com/file/d/0B_om2WpTYsRmdXpXeUUtM0pwYVk/view?usp=sharing
 
+
+****Errores detectados a lo largo del proyecto:****
+--> https://drive.google.com/file/d/0B2ner9iqB688WUdQSk5iSnhTZ2M/view?usp=sharing
+
 ****Actas:****
 * Actas de Septiembre: https://drive.google.com/file/d/0B67IGerpPzVcRkRGQlZ4QzZGUHM/view?usp=sharing
 * Actas de Octubre: https://drive.google.com/file/d/0B67IGerpPzVcWWNVSG83bFJkMDQ/view?usp=sharing
