@@ -40,6 +40,8 @@ También tenemos en cuenta la prioridad que debe tener cada caso de uso debido a
 
 * Filosofía de calidad: https://drive.google.com/file/d/0B2ner9iqB688b0hNMnF5cjRFazg/view?usp=sharing
 * Preguntas de calidad: https://drive.google.com/file/d/0B67IGerpPzVccFl0d01PWV9CSzQ/view?usp=sharing
+* Evaluación inicial de calidad: https://drive.google.com/file/d/0B67IGerpPzVcbVVKTHN4SER1eWs/view?usp=sharing
+* Evaluación final de calidad: https://drive.google.com/file/d/0B67IGerpPzVcVVpGaDVNRHBEQmc/view?usp=sharing
 
 
 ****Plan de Gestión de Configuración por el estándar IEEE 828--:****
@@ -54,3 +56,4 @@ También tenemos en cuenta la prioridad que debe tener cada caso de uso debido a
 * Actas de Septiembre: https://drive.google.com/file/d/0B67IGerpPzVcRkRGQlZ4QzZGUHM/view?usp=sharing
 * Actas de Octubre: https://drive.google.com/file/d/0B67IGerpPzVcWWNVSG83bFJkMDQ/view?usp=sharing
 * Actas de Noviembre: https://drive.google.com/file/d/0B67IGerpPzVcRmZwR3NINlNVSWc/view?usp=sharing
+* Actas de Diciembre: https://drive.google.com/file/d/0B67IGerpPzVcd1FQTFVrVDlhMVk/view?usp=sharing
